@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iluminada Arias</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #072E33 0%, #0C7076 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 50px;
+            font-family: sans-serif; /* Para el resto del texto */
+        }
+
+        /* AJUSTE DEL TÍTULO */
+        .header-title {
+            font-family: 'Playfair Display', serif; 
+            color: black;
+            font-size: 42px;         /* Un poco más grande para notar los detalles */
+            font-weight: 400;        /* Peso fino */
+            font-style: italic;      /* La cursiva le da ese toque de época */
+            text-align: center;
+            margin-bottom: 40px;
+            letter-spacing: -1px;    /* Letras un poco más juntas como en la imprenta antigua */
+            width: 90%;
+        }
+
+        .page-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        .object-block {
+            flex: 0 0 140px;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .buttons-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            flex-grow: 1;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            color: white;
+            transition: 0.3s;
+            text-transform: uppercase; /* Estilo más moderno para los botones */
+            letter-spacing: 1px;
+        }
+
+        .btn-ig { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
+        .btn-fb { background-color: #1877F2; }
+
+        .btn:active { transform: scale(0.95); }
+
+        @media (max-width: 480px) {
+            .header-title { font-size: 34px; }
+            .object-block { flex: 0 0 110px; height: 160px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="header-title">Iluminada Arias</h1>
+
+    <div class="page-container">
+        <img src="iluminada.jpeg" alt="Iluminada Arias" class="object-block">
+
+        <div class="buttons-group">
+            <a href="https://www.instagram.com/reels/C8M6sUvuuaH/" class="btn btn-ig" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/watch/?v=1299301517646188" class="btn btn-fb" target="_blank">Facebook</a>
+        </div>
+    </div>
+
+</body>
+</html>
